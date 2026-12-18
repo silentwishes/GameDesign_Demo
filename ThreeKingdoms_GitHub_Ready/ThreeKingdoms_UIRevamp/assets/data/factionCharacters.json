@@ -1,0 +1,236 @@
+[
+  {
+    "factionId": "cao_cao",
+    "characterId": "cao-cao",
+    "name": "曹操",
+    "rosterStatus": "available"
+  },
+  {
+    "factionId": "cao_cao",
+    "characterId": "xiahou-dun",
+    "name": "夏侯惇",
+    "rosterStatus": "available"
+  },
+  {
+    "factionId": "cao_cao",
+    "characterId": "xiahou-yuan",
+    "name": "夏侯渊",
+    "rosterStatus": "available"
+  },
+  {
+    "factionId": "cao_cao",
+    "characterId": "cao-ren",
+    "name": "曹仁",
+    "rosterStatus": "available"
+  },
+  {
+    "factionId": "cao_cao",
+    "characterId": "cao-hong",
+    "name": "曹洪",
+    "rosterStatus": "available"
+  },
+  {
+    "factionId": "cao_cao",
+    "characterId": "le-jin",
+    "name": "乐进",
+    "rosterStatus": "available"
+  },
+  {
+    "factionId": "cao_cao",
+    "characterId": "li-dian",
+    "name": "李典",
+    "rosterStatus": "available"
+  },
+  {
+    "factionId": "cao_cao",
+    "characterId": "xun-yu",
+    "name": "荀彧",
+    "rosterStatus": "available"
+  },
+  {
+    "factionId": "dong_zhuo",
+    "characterId": "dong-zhuo",
+    "name": "董卓",
+    "rosterStatus": "planned"
+  },
+  {
+    "factionId": "dong_zhuo",
+    "characterId": "li-ru",
+    "name": "李儒",
+    "rosterStatus": "planned"
+  },
+  {
+    "factionId": "dong_zhuo",
+    "characterId": "lu-bu",
+    "name": "吕布",
+    "rosterStatus": "planned"
+  },
+  {
+    "factionId": "dong_zhuo",
+    "characterId": "li-jue",
+    "name": "李傕",
+    "rosterStatus": "planned"
+  },
+  {
+    "factionId": "dong_zhuo",
+    "characterId": "guo-si",
+    "name": "郭汜",
+    "rosterStatus": "planned"
+  },
+  {
+    "factionId": "yuan_shao",
+    "characterId": "yuan-shao",
+    "name": "袁绍",
+    "rosterStatus": "planned"
+  },
+  {
+    "factionId": "yuan_shao",
+    "characterId": "yan-liang",
+    "name": "颜良",
+    "rosterStatus": "planned"
+  },
+  {
+    "factionId": "yuan_shao",
+    "characterId": "wen-chou",
+    "name": "文丑",
+    "rosterStatus": "planned"
+  },
+  {
+    "factionId": "yuan_shao",
+    "characterId": "tian-feng",
+    "name": "田丰",
+    "rosterStatus": "planned"
+  },
+  {
+    "factionId": "yuan_shao",
+    "characterId": "ju-shou",
+    "name": "沮授",
+    "rosterStatus": "planned"
+  },
+  {
+    "factionId": "han_fu",
+    "characterId": "han-fu",
+    "name": "韩馥",
+    "rosterStatus": "planned"
+  },
+  {
+    "factionId": "han_fu",
+    "characterId": "geng-wu",
+    "name": "耿武",
+    "rosterStatus": "planned"
+  },
+  {
+    "factionId": "han_fu",
+    "characterId": "min-chun",
+    "name": "闵纯",
+    "rosterStatus": "planned"
+  },
+  {
+    "factionId": "yuan_shu",
+    "characterId": "yuan-shu",
+    "name": "袁术",
+    "rosterStatus": "planned"
+  },
+  {
+    "factionId": "yuan_shu",
+    "characterId": "ji-ling",
+    "name": "纪灵",
+    "rosterStatus": "planned"
+  },
+  {
+    "factionId": "yuan_shu",
+    "characterId": "sun-jian",
+    "name": "孙坚",
+    "rosterStatus": "planned"
+  },
+  {
+    "factionId": "liu_dai",
+    "characterId": "liu-dai",
+    "name": "刘岱",
+    "rosterStatus": "planned"
+  },
+  {
+    "factionId": "wang_kuang",
+    "characterId": "wang-kuang",
+    "name": "王匡",
+    "rosterStatus": "planned"
+  },
+  {
+    "factionId": "kong_zhou",
+    "characterId": "kong-zhou",
+    "name": "孔伷",
+    "rosterStatus": "planned"
+  },
+  {
+    "factionId": "tao_qian",
+    "characterId": "tao-qian",
+    "name": "陶谦",
+    "rosterStatus": "planned"
+  },
+  {
+    "factionId": "tao_qian",
+    "characterId": "cao-bao",
+    "name": "曹豹",
+    "rosterStatus": "planned"
+  },
+  {
+    "factionId": "gong_sun_zan",
+    "characterId": "gong-sun-zan",
+    "name": "公孙瓒",
+    "rosterStatus": "planned"
+  },
+  {
+    "factionId": "liu_biao",
+    "characterId": "liu-biao",
+    "name": "刘表",
+    "rosterStatus": "planned"
+  },
+  {
+    "factionId": "liu_biao",
+    "characterId": "kuai-liang",
+    "name": "蒯良",
+    "rosterStatus": "planned"
+  },
+  {
+    "factionId": "liu_biao",
+    "characterId": "kuai-yue",
+    "name": "蒯越",
+    "rosterStatus": "planned"
+  },
+  {
+    "factionId": "liu_yan",
+    "characterId": "liu-yan",
+    "name": "刘焉",
+    "rosterStatus": "planned"
+  },
+  {
+    "factionId": "liu_yan",
+    "characterId": "zhang-ren",
+    "name": "张任",
+    "rosterStatus": "planned"
+  },
+  {
+    "factionId": "liu_yan",
+    "characterId": "yan-yan",
+    "name": "严颜",
+    "rosterStatus": "planned"
+  },
+  {
+    "factionId": "liu_bei",
+    "characterId": "liu-bei",
+    "name": "刘备",
+    "rosterStatus": "planned"
+  },
+  {
+    "factionId": "liu_bei",
+    "characterId": "guan-yu",
+    "name": "关羽",
+    "rosterStatus": "planned"
+  },
+  {
+    "factionId": "liu_bei",
+    "characterId": "zhang-fei",
+    "name": "张飞",
+    "rosterStatus": "planned"
+  }
+]

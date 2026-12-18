@@ -1,0 +1,145 @@
+[
+  {
+    "factionId": "cao_cao",
+    "resources": {
+      "grain": 10,
+      "manpower": 20,
+      "talent": 10,
+      "prestige": 10,
+      "popularSupport": 20
+    },
+    "configurationStatus": "configured_phase_9_2"
+  },
+  {
+    "factionId": "dong_zhuo",
+    "resources": {
+      "grain": 90,
+      "manpower": 90,
+      "talent": 60,
+      "prestige": 70,
+      "popularSupport": 25
+    },
+    "configurationStatus": "configured_phase_9_2"
+  },
+  {
+    "factionId": "yuan_shao",
+    "resources": {
+      "grain": 80,
+      "manpower": 80,
+      "talent": 80,
+      "prestige": 85,
+      "popularSupport": 65
+    },
+    "configurationStatus": "configured_phase_9_2"
+  },
+  {
+    "factionId": "han_fu",
+    "resources": {
+      "grain": 65,
+      "manpower": 45,
+      "talent": 40,
+      "prestige": 50,
+      "popularSupport": 55
+    },
+    "configurationStatus": "configured_phase_9_2"
+  },
+  {
+    "factionId": "yuan_shu",
+    "resources": {
+      "grain": 75,
+      "manpower": 70,
+      "talent": 55,
+      "prestige": 65,
+      "popularSupport": 40
+    },
+    "configurationStatus": "configured_phase_9_2"
+  },
+  {
+    "factionId": "liu_dai",
+    "resources": {
+      "grain": 45,
+      "manpower": 40,
+      "talent": 35,
+      "prestige": 45,
+      "popularSupport": 50
+    },
+    "configurationStatus": "configured_phase_9_2"
+  },
+  {
+    "factionId": "wang_kuang",
+    "resources": {
+      "grain": 40,
+      "manpower": 35,
+      "talent": 30,
+      "prestige": 35,
+      "popularSupport": 40
+    },
+    "configurationStatus": "configured_phase_9_2"
+  },
+  {
+    "factionId": "kong_zhou",
+    "resources": {
+      "grain": 40,
+      "manpower": 30,
+      "talent": 35,
+      "prestige": 40,
+      "popularSupport": 45
+    },
+    "configurationStatus": "configured_phase_9_2"
+  },
+  {
+    "factionId": "tao_qian",
+    "resources": {
+      "grain": 70,
+      "manpower": 60,
+      "talent": 55,
+      "prestige": 65,
+      "popularSupport": 70
+    },
+    "configurationStatus": "configured_phase_9_2"
+  },
+  {
+    "factionId": "gong_sun_zan",
+    "resources": {
+      "grain": 55,
+      "manpower": 75,
+      "talent": 45,
+      "prestige": 65,
+      "popularSupport": 55
+    },
+    "configurationStatus": "configured_phase_9_2"
+  },
+  {
+    "factionId": "liu_biao",
+    "resources": {
+      "grain": 80,
+      "manpower": 55,
+      "talent": 70,
+      "prestige": 75,
+      "popularSupport": 75
+    },
+    "configurationStatus": "configured_phase_9_2"
+  },
+  {
+    "factionId": "liu_yan",
+    "resources": {
+      "grain": 75,
+      "manpower": 55,
+      "talent": 60,
+      "prestige": 65,
+      "popularSupport": 70
+    },
+    "configurationStatus": "configured_phase_9_2"
+  },
+  {
+    "factionId": "liu_bei",
+    "resources": {
+      "grain": 5,
+      "manpower": 5,
+      "talent": 5,
+      "prestige": 25,
+      "popularSupport": 20
+    },
+    "configurationStatus": "configured_phase_9_2"
+  }
+]
