@@ -1,0 +1,106 @@
+[
+  {
+    "id": "cao_cao",
+    "name": "曹操",
+    "type": "player",
+    "leaderId": "cao-cao",
+    "category": "major",
+    "status": "active"
+  },
+  {
+    "id": "dong_zhuo",
+    "name": "董卓",
+    "type": "npc",
+    "leaderId": "dong-zhuo",
+    "category": "major",
+    "status": "active"
+  },
+  {
+    "id": "yuan_shao",
+    "name": "袁绍",
+    "type": "npc",
+    "leaderId": "yuan-shao",
+    "category": "major",
+    "status": "active"
+  },
+  {
+    "id": "han_fu",
+    "name": "韩馥",
+    "type": "npc",
+    "leaderId": "han-fu",
+    "category": "major",
+    "status": "active"
+  },
+  {
+    "id": "yuan_shu",
+    "name": "袁术",
+    "type": "npc",
+    "leaderId": "yuan-shu",
+    "category": "major",
+    "status": "active"
+  },
+  {
+    "id": "liu_dai",
+    "name": "刘岱",
+    "type": "npc",
+    "leaderId": "liu-dai",
+    "category": "major",
+    "status": "active"
+  },
+  {
+    "id": "wang_kuang",
+    "name": "王匡",
+    "type": "npc",
+    "leaderId": "wang-kuang",
+    "category": "major",
+    "status": "active"
+  },
+  {
+    "id": "kong_zhou",
+    "name": "孔伷",
+    "type": "npc",
+    "leaderId": "kong-zhou",
+    "category": "major",
+    "status": "active"
+  },
+  {
+    "id": "tao_qian",
+    "name": "陶谦",
+    "type": "npc",
+    "leaderId": "tao-qian",
+    "category": "major",
+    "status": "active"
+  },
+  {
+    "id": "gong_sun_zan",
+    "name": "公孙瓒",
+    "type": "npc",
+    "leaderId": "gong-sun-zan",
+    "category": "major",
+    "status": "active"
+  },
+  {
+    "id": "liu_biao",
+    "name": "刘表",
+    "type": "npc",
+    "leaderId": "liu-biao",
+    "category": "major",
+    "status": "active"
+  },
+  {
+    "id": "liu_yan",
+    "name": "刘焉",
+    "type": "npc",
+    "leaderId": "liu-yan",
+    "category": "major",
+    "status": "active"
+  },
+  {
+    "id": "liu_bei",
+    "name": "刘备",
+    "type": "independent",
+    "leaderId": "liu-bei",
+    "category": "independent",
+    "status": "active"
+  }
+]
