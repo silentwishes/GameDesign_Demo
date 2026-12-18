@@ -45,28 +45,9 @@
 
 ## 如何运行
 
-### 本地运行
+游戏已部署至 GitHub Pages，无需下载或安装任何程序，打开下方链接即可游玩。
 
-项目使用 `fetch()` 读取 JSON 数据。请通过本地静态服务器运行，不建议直接双击 `index.html`。
-
-1. 下载或克隆项目。
-2. 使用 VS Code 打开项目文件夹（即包含 `index.html` 的 `ThreeKingdoms_UIRevamp` 文件夹）。
-3. 使用 VS Code 的 Live Server 扩展启动 `index.html`。
-4. 浏览器打开 Live Server 提供的本地地址即可开始游戏。
-
-项目没有 npm 安装步骤，也没有构建流程。页面、数据和资源均通过相对路径加载。
-
-### GitHub Pages 部署
-
-项目是静态前端页面，可部署到 GitHub Pages：
-
-1. 将 `ThreeKingdoms_UIRevamp` 文件夹中的**项目内容**上传到 GitHub 仓库根目录（确保 `index.html` 位于仓库根目录）。
-2. 打开仓库 **Settings → Pages**。
-3. 在 Build and deployment 中选择 **Deploy from a branch**。
-4. 选择 `main` 分支和 `/ (root)` 目录并保存。
-5. 等待 GitHub Pages 完成部署后，通过页面提供的地址访问。
-
-如果仓库使用子目录部署，需要确保页面引用的相对路径仍能正确找到 `css/`、`js/`、`data/` 和 `assets/`。
+**在线 Demo：** [《三国：假如》在线体验](https://silentwishes.github.io/GameDesign_Demo/)
 
 ## 核心玩法
 
@@ -305,6 +286,32 @@
 | 李典 | 70 / 78 / 78 / 76 / 69 | 谨慎、知书达理 |
 | 荀彧 | 28 / 65 / 96 / 95 / 90 | 王佐之才、举贤任能 |
 
+### 5.人物立绘展示
+
+#### 曹操
+![曹操](assets/characters/cao-cao.png)
+
+#### 夏侯惇
+![夏侯惇](assets/characters/xiahou-dun.png)
+
+#### 夏侯渊
+![夏侯渊](assets/characters/xiahou-yuan.png)
+
+#### 曹洪
+![曹洪](assets/characters/cao-hong.png)
+
+#### 曹仁
+![曹仁](assets/characters/cao-ren.png)
+
+### 乐进
+![乐进](assets/characters/le-jin.png)
+
+#### 李典
+![李典](assets/characters/li-dian.png)
+
+#### 荀彧
+![荀彧](assets/characters/xun-yu.png)
+
 ## 日常事件
 
 日常事件池当前包含 7 个事件定义：
@@ -347,9 +354,7 @@
 - 当前地图包含东汉末年 **13 个州部、79 个郡国示意区域**，可查看州部和郡国的名称、治所及简介。
 - 地图支持悬停查看信息、滚轮缩放、拖拽平移和复位。
 - 地图是游戏展示用的历史地理近似示意，不是精确 GIS 边界数据，不应用于学术地理测绘。
-- 势力数据包含 12 个主要势力：曹操、董卓、袁绍、韩馥、袁术、刘岱、王匡、孔伷、陶谦、公孙瓒、刘表、刘焉；另有独立势力刘备。
-- 曹操开局仅控制陈留郡；刘备开局不控制郡城。
-- 势力数据当前主要用于开局配置、人物归属、地图背景信息和资源初始化。当前 Demo 不包含完整的外交关系、势力好感度、NPC 自主扩张或势力战争模拟。
+- 当前地图的功能仅作为占位示意，待拓展
 
 ## 界面功能
 
@@ -397,7 +402,6 @@
 ```text
 ThreeKingdoms_UIRevamp/
 ├── index.html
-├── README.md
 ├── assets/
 │   ├── characters/          # 人物立绘
 │   ├── fonts/               # HYPixel11 字体文件
@@ -452,12 +456,6 @@ ThreeKingdoms_UIRevamp/
 9. **素材与发布规范：** 补充素材来源、授权说明、项目许可证和版本变更记录，便于公开发布与后续维护。
 
 以上是建议项，不代表这些功能已经实现。
-
-## 公开仓库前的素材检查
-
-项目当前包含人物立绘、地图 SVG 和 `assets/fonts/HYPixel11pxU.ttf` 字体文件。公开 GitHub 仓库前，请逐项确认这些文件的来源、使用范围以及是否允许公开展示和再分发。尤其不要默认字体文件可以随项目自由分发；若授权不允许再分发，应先从公开仓库移除字体文件，并保留合适的系统字体回退方案。
-
-地图为游戏用途的近似示意图。若后续补充外部地图素材、音效、音乐或其他美术资源，也应在仓库中注明作者、来源和授权条件。
 
 ---
 
