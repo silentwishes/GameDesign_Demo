@@ -1,0 +1,93 @@
+[
+  {
+    "id": "chenliu",
+    "name": "陈留郡",
+    "factionId": "cao_cao",
+    "mapNodeId": null,
+    "controlType": "initial"
+  },
+  {
+    "id": "henan_yin",
+    "name": "河南尹",
+    "factionId": "dong_zhuo",
+    "mapNodeId": null,
+    "controlType": "initial"
+  },
+  {
+    "id": "jingzhao_yin",
+    "name": "京兆尹",
+    "factionId": "dong_zhuo",
+    "mapNodeId": null,
+    "controlType": "initial"
+  },
+  {
+    "id": "bohai",
+    "name": "渤海郡",
+    "factionId": "yuan_shao",
+    "mapNodeId": null,
+    "controlType": "initial"
+  },
+  {
+    "id": "wei",
+    "name": "魏郡",
+    "factionId": "han_fu",
+    "mapNodeId": null,
+    "controlType": "initial"
+  },
+  {
+    "id": "nanyang",
+    "name": "南阳郡",
+    "factionId": "yuan_shu",
+    "mapNodeId": null,
+    "controlType": "initial"
+  },
+  {
+    "id": "dongping",
+    "name": "东平国",
+    "factionId": "liu_dai",
+    "mapNodeId": null,
+    "controlType": "initial"
+  },
+  {
+    "id": "henei",
+    "name": "河内郡",
+    "factionId": "wang_kuang",
+    "mapNodeId": null,
+    "controlType": "initial"
+  },
+  {
+    "id": "yingchuan",
+    "name": "颍川郡",
+    "factionId": "kong_zhou",
+    "mapNodeId": null,
+    "controlType": "initial"
+  },
+  {
+    "id": "xiapi",
+    "name": "下邳国",
+    "factionId": "tao_qian",
+    "mapNodeId": null,
+    "controlType": "initial"
+  },
+  {
+    "id": "youbeiping",
+    "name": "右北平郡",
+    "factionId": "gong_sun_zan",
+    "mapNodeId": null,
+    "controlType": "initial"
+  },
+  {
+    "id": "nanjun",
+    "name": "南郡",
+    "factionId": "liu_biao",
+    "mapNodeId": null,
+    "controlType": "initial"
+  },
+  {
+    "id": "shu",
+    "name": "蜀郡",
+    "factionId": "liu_yan",
+    "mapNodeId": null,
+    "controlType": "initial"
+  }
+]
